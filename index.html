@@ -576,7 +576,11 @@
           wyrTitle: "لو خيروك",
           wyrDesc: "اختيارات مستحيلة ومضحكة مع تصويت مباشر ونسب مئوية بين اختيارين.",
           emojiTitle: "إيموجي سينما",
-          emojiDesc: "خمّن اسم الفيلم المصري أو العالمي من مجرد 3 إيموجي بس!"
+          emojiDesc: "خمّن اسم الفيلم المصري أو العالمي من مجرد 3 إيموجي بس!",
+          eyesTitle: "عيون اللاعب (30 نجم)",
+          eyesDesc: "شوف عيون اللاعب بس — مصريين وعرب وعالميين — وخمّن هو مين!",
+          castTitle: "إيه الفيلم؟ (الشخصيات)",
+          castDesc: "بنجيبلك الشخصيات والممثلين اللي عملوا الفيلم وإنت تخمّن اسمه!"
         },
         quickPlayersLabel: "اللاعبين في القعدة",
         editPlayers: "تعديل",
@@ -613,6 +617,10 @@
           subtitle: "تمثيل، ضحك، ونوستالجيا سينما",
           tabAct: "مثّل الفيلم",
           tabQuote: "أشهر إيفيه",
+          tabCast: "إيه الفيلم؟",
+          castPrompt: "مين الفيلم اللي مثّلوه الشخصيات دي؟",
+          castAward: "اللي عرف الفيلم ياخد +15",
+          castNext: "فيلم تاني",
           regionLabel: "النوع:",
           regions: { all: "الكل", ar: "مصري / عربي", en: "عالمي" },
           actorLabel: "دور التمثيل على:",
@@ -637,13 +645,22 @@
         },
         party: {
           title: "ألعاب جماعية",
-          subtitle: "6 ألعاب جماعية ومسرحية تولّع القعدة!",
+          subtitle: "7 ألعاب جماعية ومسرحية وكروية تولّع القعدة!",
           tabLikely: "مين أكتر واحد؟",
           tabFive: "5 ثواني",
           tabTaboo: "ممنوع تقول",
           tabImprov: "ارتجال مسرحي",
           tabWyr: "لو خيروك",
           tabEmoji: "إيموجي سينما",
+          tabEyes: "عيون اللاعب",
+          eyesPrompt: "دي عيون أنهي لاعب كورة؟",
+          eyesRegions: { all: "الكل (30)", ar: "مصريين وعرب", en: "عالميين" },
+          eyesRevealBtn: "اكشف اللاعب",
+          eyesCorrect: "إجابة صح! عاش يا نجم!",
+          eyesWrong: "لأ مش هو! جرّب تاني أو اكشف الإجابة",
+          eyesAward: "اللي عرف اللاعب ياخد +15",
+          eyesNext: "لاعب تاني",
+          eyesChoiceMode: "اختيارات",
           improvActors: "أبطال المشهد:",
           improvStyle: "بأسلوب تمثيل:",
           improvPickNew: "غيّر الممثلين والأسلوب",
@@ -706,7 +723,9 @@
             taboo: "ممنوع تقول",
             improv: "ارتجال مسرحي",
             wyr: "لو خيروك",
-            emoji: "إيموجي سينما"
+            emoji: "إيموجي سينما",
+            eyes: "عيون اللاعب",
+            cast: "إيه الفيلم؟"
           },
           customBadge: "خاص بيك",
           builtinBadge: "أساسي",
@@ -851,7 +870,11 @@
           wyrTitle: "Would You Rather",
           wyrDesc: "Hilarious impossible choices with live group voting & percentage bars.",
           emojiTitle: "Emoji Cinema",
-          emojiDesc: "Guess iconic Egyptian & global movies from just 3 emoji clues!"
+          emojiDesc: "Guess iconic Egyptian & global movies from just 3 emoji clues!",
+          eyesTitle: "Player Eyes (30 Stars)",
+          eyesDesc: "Study zoomed-in eyes of Egyptian, Arab & world football stars!",
+          castTitle: "What's the Movie? (Cast)",
+          castDesc: "We show the starring actors & characters — you guess the movie!"
         },
         quickPlayersLabel: "Squad in this round",
         editPlayers: "Edit",
@@ -888,6 +911,10 @@
           subtitle: "Acting, quotes, and pure cinema nostalgia",
           tabAct: "Act It Out",
           tabQuote: "Famous Quote",
+          tabCast: "What's the Movie?",
+          castPrompt: "Which movie features this cast & characters?",
+          castAward: "Winner gets +15",
+          castNext: "Next Movie",
           regionLabel: "Pool:",
           regions: { all: "All", ar: "Egyptian / Arabic", en: "Global" },
           actorLabel: "Acting turn:",
@@ -912,13 +939,22 @@
         },
         party: {
           title: "Party Games",
-          subtitle: "6 crowd & theater games to keep the energy sky-high!",
+          subtitle: "7 crowd, theater & football games to keep the energy sky-high!",
           tabLikely: "Most Likely To",
           tabFive: "5-Second Rule",
           tabTaboo: "Taboo",
           tabImprov: "Improv Scene",
           tabWyr: "Would You Rather",
           tabEmoji: "Emoji Cinema",
+          tabEyes: "Player Eyes",
+          eyesPrompt: "Whose eyes are these?",
+          eyesRegions: { all: "All (30)", ar: "Egyptian & Arab", en: "World Stars" },
+          eyesRevealBtn: "Reveal Player",
+          eyesCorrect: "Nailed it! What a guess!",
+          eyesWrong: "Not quite! Try again or reveal",
+          eyesAward: "Winner gets +15",
+          eyesNext: "Next Player",
+          eyesChoiceMode: "Choices",
           improvActors: "Stage actors:",
           improvStyle: "Acting style:",
           improvPickNew: "Shuffle Actors & Style",
@@ -981,7 +1017,9 @@
             taboo: "Taboo Words",
             improv: "Improv Scenes",
             wyr: "Would You Rather",
-            emoji: "Emoji Cinema"
+            emoji: "Emoji Cinema",
+            eyes: "Player Eyes",
+            cast: "What's the Movie?"
           },
           customBadge: "Custom",
           builtinBadge: "Built-in",
@@ -1317,7 +1355,935 @@
         { id: "e18", region: "ar", emojis: "🏛️ 🗿 🌙", answerAr: "الحرب العالمية الثالثة", answerEn: "World War III (Egypt)", hintAr: "متحف تماثيل بتصحى بالليل", hintEn: "Museum statues come alive" },
         { id: "e19", region: "ar", emojis: "🔁 💍 🌅", answerAr: "ألف مبروك", answerEn: "Alf Mabrouk", hintAr: "يوم الفرح بيتكرر", hintEn: "Wedding day time loop" },
         { id: "e20", region: "ar", emojis: "🎓 💛 🐪", answerAr: "صعيدي في الجامعة الأمريكية", answerEn: "Saeedi fel Gam'a el Amrekeya", hintAr: "بدلة صفرا ومحمد هنيدي", hintEn: "Yellow suit & university" }
-      ]
+      ],
+
+      eyes: [
+        {
+                "id": "e01",
+                "region": "ar",
+                "nameAr": "محمد صلاح",
+                "nameEn": "Mohamed Salah",
+                "hintAr": "مصر · جناح هجوم",
+                "hintEn": "Egypt · Forward",
+                "eyeImg": "assets/eyes/e01.jpg",
+                "faceImg": "assets/players/e01.jpg"
+        },
+        {
+                "id": "e02",
+                "region": "ar",
+                "nameAr": "عمر مرموش",
+                "nameEn": "Omar Marmoush",
+                "hintAr": "مصر · مهاجم",
+                "hintEn": "Egypt · Forward",
+                "eyeImg": "assets/eyes/e02.jpg",
+                "faceImg": "assets/players/e02.jpg"
+        },
+        {
+                "id": "e03",
+                "region": "ar",
+                "nameAr": "أحمد سيد زيزو",
+                "nameEn": "Ahmed Sayed Zizo",
+                "hintAr": "مصر · جناح",
+                "hintEn": "Egypt · Winger",
+                "eyeImg": "assets/eyes/e03.jpg",
+                "faceImg": "assets/players/e03.jpg"
+        },
+        {
+                "id": "e04",
+                "region": "ar",
+                "nameAr": "محمود حسن تريزيجيه",
+                "nameEn": "Trézéguet",
+                "hintAr": "مصر · جناح",
+                "hintEn": "Egypt · Winger",
+                "eyeImg": "assets/eyes/e04.jpg",
+                "faceImg": "assets/players/e04.jpg"
+        },
+        {
+                "id": "e05",
+                "region": "ar",
+                "nameAr": "مصطفى محمد",
+                "nameEn": "Mostafa Mohamed",
+                "hintAr": "مصر · مهاجم",
+                "hintEn": "Egypt · Striker",
+                "eyeImg": "assets/eyes/e05.jpg",
+                "faceImg": "assets/players/e05.jpg"
+        },
+        {
+                "id": "e06",
+                "region": "ar",
+                "nameAr": "محمد النني",
+                "nameEn": "Mohamed Elneny",
+                "hintAr": "مصر · وسط ملعب",
+                "hintEn": "Egypt · Midfielder",
+                "eyeImg": "assets/eyes/e06.jpg",
+                "faceImg": "assets/players/e06.jpg"
+        },
+        {
+                "id": "e07",
+                "region": "ar",
+                "nameAr": "محمد الشناوي",
+                "nameEn": "Mohamed El Shenawy",
+                "hintAr": "مصر · حارس مرمى",
+                "hintEn": "Egypt · Goalkeeper",
+                "eyeImg": "assets/eyes/e07.jpg",
+                "faceImg": "assets/players/e07.jpg"
+        },
+        {
+                "id": "e08",
+                "region": "ar",
+                "nameAr": "محمد أبو تريكة",
+                "nameEn": "Mohamed Aboutrika",
+                "hintAr": "أسطورة مصرية · صانع ألعاب",
+                "hintEn": "Egypt Legend · Playmaker",
+                "eyeImg": "assets/eyes/e08.jpg",
+                "faceImg": "assets/players/e08.jpg"
+        },
+        {
+                "id": "e09",
+                "region": "ar",
+                "nameAr": "أحمد حسام ميدو",
+                "nameEn": "Mido",
+                "hintAr": "أسطورة مصرية · مهاجم",
+                "hintEn": "Egypt Legend · Striker",
+                "eyeImg": "assets/eyes/e09.jpg",
+                "faceImg": "assets/players/e09.jpg"
+        },
+        {
+                "id": "e10",
+                "region": "ar",
+                "nameAr": "ياسين بونو",
+                "nameEn": "Yassine Bounou",
+                "hintAr": "المغرب · حارس مرمى",
+                "hintEn": "Morocco · Goalkeeper",
+                "eyeImg": "assets/eyes/e10.jpg",
+                "faceImg": "assets/players/e10.jpg"
+        },
+        {
+                "id": "e11",
+                "region": "ar",
+                "nameAr": "أشرف حكيمي",
+                "nameEn": "Achraf Hakimi",
+                "hintAr": "المغرب · ظهير أيمن",
+                "hintEn": "Morocco · Right-back",
+                "eyeImg": "assets/eyes/e11.jpg",
+                "faceImg": "assets/players/e11.jpg"
+        },
+        {
+                "id": "e12",
+                "region": "ar",
+                "nameAr": "رياض محرز",
+                "nameEn": "Riyad Mahrez",
+                "hintAr": "الجزائر · جناح",
+                "hintEn": "Algeria · Winger",
+                "eyeImg": "assets/eyes/e12.jpg",
+                "faceImg": "assets/players/e12.jpg"
+        },
+        {
+                "id": "e13",
+                "region": "en",
+                "nameAr": "ليونيل ميسي",
+                "nameEn": "Lionel Messi",
+                "hintAr": "الأرجنتين · أسطورة",
+                "hintEn": "Argentina · Legend",
+                "eyeImg": "assets/eyes/e13.jpg",
+                "faceImg": "assets/players/e13.jpg"
+        },
+        {
+                "id": "e14",
+                "region": "en",
+                "nameAr": "كريستيانو رونالدو",
+                "nameEn": "Cristiano Ronaldo",
+                "hintAr": "البرتغال · مهاجم",
+                "hintEn": "Portugal · Forward",
+                "eyeImg": "assets/eyes/e14.jpg",
+                "faceImg": "assets/players/e14.jpg"
+        },
+        {
+                "id": "e15",
+                "region": "en",
+                "nameAr": "كيليان مبابي",
+                "nameEn": "Kylian Mbappé",
+                "hintAr": "فرنسا · مهاجم",
+                "hintEn": "France · Forward",
+                "eyeImg": "assets/eyes/e15.jpg",
+                "faceImg": "assets/players/e15.jpg"
+        },
+        {
+                "id": "e16",
+                "region": "en",
+                "nameAr": "إيرلينج هالاند",
+                "nameEn": "Erling Haaland",
+                "hintAr": "النرويج · مهاجم",
+                "hintEn": "Norway · Striker",
+                "eyeImg": "assets/eyes/e16.jpg",
+                "faceImg": "assets/players/e16.jpg"
+        },
+        {
+                "id": "e17",
+                "region": "en",
+                "nameAr": "نيمار جونيور",
+                "nameEn": "Neymar Jr.",
+                "hintAr": "البرازيل · جناح",
+                "hintEn": "Brazil · Forward",
+                "eyeImg": "assets/eyes/e17.jpg",
+                "faceImg": "assets/players/e17.jpg"
+        },
+        {
+                "id": "e18",
+                "region": "en",
+                "nameAr": "فينيسيوس جونيور",
+                "nameEn": "Vinícius Júnior",
+                "hintAr": "البرازيل · جناح",
+                "hintEn": "Brazil · Winger",
+                "eyeImg": "assets/eyes/e18.jpg",
+                "faceImg": "assets/players/e18.jpg"
+        },
+        {
+                "id": "e19",
+                "region": "en",
+                "nameAr": "جود بيلينجهام",
+                "nameEn": "Jude Bellingham",
+                "hintAr": "إنجلترا · وسط ملعب",
+                "hintEn": "England · Midfielder",
+                "eyeImg": "assets/eyes/e19.jpg",
+                "faceImg": "assets/players/e19.jpg"
+        },
+        {
+                "id": "e20",
+                "region": "en",
+                "nameAr": "لامين يامال",
+                "nameEn": "Lamine Yamal",
+                "hintAr": "إسبانيا · جناح",
+                "hintEn": "Spain · Winger",
+                "eyeImg": "assets/eyes/e20.jpg",
+                "faceImg": "assets/players/e20.jpg"
+        },
+        {
+                "id": "e21",
+                "region": "en",
+                "nameAr": "كيفن دي بروين",
+                "nameEn": "Kevin De Bruyne",
+                "hintAr": "بلجيكا · صانع ألعاب",
+                "hintEn": "Belgium · Midfielder",
+                "eyeImg": "assets/eyes/e21.jpg",
+                "faceImg": "assets/players/e21.jpg"
+        },
+        {
+                "id": "e22",
+                "region": "en",
+                "nameAr": "لوكا مودريتش",
+                "nameEn": "Luka Modrić",
+                "hintAr": "كرواتيا · وسط ملعب",
+                "hintEn": "Croatia · Midfielder",
+                "eyeImg": "assets/eyes/e22.jpg",
+                "faceImg": "assets/players/e22.jpg"
+        },
+        {
+                "id": "e23",
+                "region": "en",
+                "nameAr": "روبرت ليفاندوفسكي",
+                "nameEn": "Robert Lewandowski",
+                "hintAr": "بولندا · مهاجم",
+                "hintEn": "Poland · Striker",
+                "eyeImg": "assets/eyes/e23.jpg",
+                "faceImg": "assets/players/e23.jpg"
+        },
+        {
+                "id": "e24",
+                "region": "en",
+                "nameAr": "هاري كين",
+                "nameEn": "Harry Kane",
+                "hintAr": "إنجلترا · مهاجم",
+                "hintEn": "England · Striker",
+                "eyeImg": "assets/eyes/e24.jpg",
+                "faceImg": "assets/players/e24.jpg"
+        },
+        {
+                "id": "e25",
+                "region": "en",
+                "nameAr": "كريم بنزيما",
+                "nameEn": "Karim Benzema",
+                "hintAr": "فرنسا · مهاجم",
+                "hintEn": "France · Striker",
+                "eyeImg": "assets/eyes/e25.jpg",
+                "faceImg": "assets/players/e25.jpg"
+        },
+        {
+                "id": "e26",
+                "region": "en",
+                "nameAr": "بيدري",
+                "nameEn": "Pedri",
+                "hintAr": "إسبانيا · وسط ملعب",
+                "hintEn": "Spain · Midfielder",
+                "eyeImg": "assets/eyes/e26.jpg",
+                "faceImg": "assets/players/e26.jpg"
+        },
+        {
+                "id": "e27",
+                "region": "en",
+                "nameAr": "فيرجيل فان دايك",
+                "nameEn": "Virgil van Dijk",
+                "hintAr": "هولندا · مدافع",
+                "hintEn": "Netherlands · Defender",
+                "eyeImg": "assets/eyes/e27.jpg",
+                "faceImg": "assets/players/e27.jpg"
+        },
+        {
+                "id": "e28",
+                "region": "en",
+                "nameAr": "رونالدينيو",
+                "nameEn": "Ronaldinho",
+                "hintAr": "البرازيل · ساحر الكرة",
+                "hintEn": "Brazil · Legend",
+                "eyeImg": "assets/eyes/e28.jpg",
+                "faceImg": "assets/players/e28.jpg"
+        },
+        {
+                "id": "e29",
+                "region": "en",
+                "nameAr": "زين الدين زيدان",
+                "nameEn": "Zinedine Zidane",
+                "hintAr": "فرنسا · أسطورة",
+                "hintEn": "France · Legend",
+                "eyeImg": "assets/eyes/e29.jpg",
+                "faceImg": "assets/players/e29.jpg"
+        },
+        {
+                "id": "e30",
+                "region": "en",
+                "nameAr": "مسعود أوزيل",
+                "nameEn": "Mesut Özil",
+                "hintAr": "ألمانيا · صانع ألعاب",
+                "hintEn": "Germany · Playmaker",
+                "eyeImg": "assets/eyes/e30.jpg",
+                "faceImg": "assets/players/e30.jpg"
+        }
+],
+
+      cast: [
+        {
+                "id": "cs1",
+                "region": "ar",
+                "year": "2000",
+                "castAr": [
+                        "علاء ولي الدين (صلاح / عاشور / جواهر)",
+                        "أحمد حلمي (عاطف)",
+                        "محمد سعد (اللمبي)",
+                        "حسن حسني"
+                ],
+                "castEn": [
+                        "Alaa Wali El-Din (Salah / Gawaher)",
+                        "Ahmed Helmy (Atef)",
+                        "Mohamed Saad (El Lembi)",
+                        "Hassan Hosny"
+                ],
+                "answerAr": "الناظر",
+                "answerEn": "El Nazer",
+                "hintAr": "كوميديا عن مدرسة وحياة طالب فاشل",
+                "hintEn": "School comedy classic (2000)"
+        },
+        {
+                "id": "cs2",
+                "region": "ar",
+                "year": "2010",
+                "castAr": [
+                        "أحمد حلمي (مصري العربي)",
+                        "إدوارد (أمين)",
+                        "إيمي سمير غانم",
+                        "لطفي لبيب"
+                ],
+                "castEn": [
+                        "Ahmed Helmy (Masry El-Araby)",
+                        "Edward (Amin)",
+                        "Amy Samir Ghanem",
+                        "Lotfy Labib"
+                ],
+                "answerAr": "عسل أسود",
+                "answerEn": "Assal Eswed",
+                "hintAr": "مصري راجع من أمريكا بجواز سفر أمريكي",
+                "hintEn": "An Egyptian-American visiting Cairo"
+        },
+        {
+                "id": "cs3",
+                "region": "ar",
+                "year": "1998",
+                "castAr": [
+                        "محمد هنيدي (خلف الدهشوري)",
+                        "أحمد السقا (علي)",
+                        "منى زكي (سيادة)",
+                        "طارق لطفي",
+                        "هاني رمزي"
+                ],
+                "castEn": [
+                        "Mohamed Henedy (Khalaf)",
+                        "Ahmed El-Sakka (Ali)",
+                        "Mona Zaki",
+                        "Tarek Lotfy",
+                        "Hany Ramzy"
+                ],
+                "answerAr": "صعيدي في الجامعة الأمريكية",
+                "answerEn": "Saeedi fel Gam'a el Amrekeya",
+                "hintAr": "بدلة صفرا ومنحة دراسية",
+                "hintEn": "Yellow suit & university scholarship"
+        },
+        {
+                "id": "cs4",
+                "region": "ar",
+                "year": "1999",
+                "castAr": [
+                        "محمد هنيدي (همام)",
+                        "أحمد السقا (أدريانو)",
+                        "محمد يوسف",
+                        "إنعام سالوسة"
+                ],
+                "castEn": [
+                        "Mohamed Henedy (Hammam)",
+                        "Ahmed El-Sakka (Adriano)",
+                        "Mohamed Youssef",
+                        "Enaam Salousa"
+                ],
+                "answerAr": "همام في أمستردام",
+                "answerEn": "Hammam fi Amsterdam",
+                "hintAr": "سفر هولندا ومنافسة مطاعم",
+                "hintEn": "Chasing dreams in Amsterdam"
+        },
+        {
+                "id": "cs5",
+                "region": "ar",
+                "year": "2001",
+                "castAr": [
+                        "محمد هنيدي (نادر سيف الدين)",
+                        "حنان ترك (عفت الشربيني)",
+                        "لطفي لبيب",
+                        "سليمان عيد"
+                ],
+                "castEn": [
+                        "Mohamed Henedy (Nader)",
+                        "Hanan Tork (Effat)",
+                        "Lotfy Labib",
+                        "Soliman Eid"
+                ],
+                "answerAr": "جاءنا البيان التالي",
+                "answerEn": "Ga'na El Bayan El Taly",
+                "hintAr": "مذيع أخبار ونشرة تلفزيونية",
+                "hintEn": "TV news reporter comedy"
+        },
+        {
+                "id": "cs6",
+                "region": "ar",
+                "year": "2004",
+                "castAr": [
+                        "محمد هنيدي (محي الشرقاوي)",
+                        "سامي سرحان (جابر الشرقاوي)",
+                        "ضياء الميرغني",
+                        "كامالا"
+                ],
+                "castEn": [
+                        "Mohamed Henedy (Mohi)",
+                        "Samy Sarhan",
+                        "Diaa El-Mirghany",
+                        "Kamala"
+                ],
+                "answerAr": "فول الصين العظيم",
+                "answerEn": "Fool El Seen El Azeem",
+                "hintAr": "مسابقة طبخ في الصين",
+                "hintEn": "Cooking competition in China"
+        },
+        {
+                "id": "cs7",
+                "region": "ar",
+                "year": "2007",
+                "castAr": [
+                        "أحمد حلمي (سمسم / بيبو / البرنس)",
+                        "منة شلبي (ندى)",
+                        "خالد الصاوي (د. سليمان)",
+                        "لطفي لبيب"
+                ],
+                "castEn": [
+                        "Ahmed Helmy (3 twins)",
+                        "Menna Shalaby (Nada)",
+                        "Khaled El-Sawy",
+                        "Lotfy Labib"
+                ],
+                "answerAr": "كده رضا",
+                "answerEn": "Keda Reda",
+                "hintAr": "تلات إخوات توأم متفقين على خطة",
+                "hintEn": "Three identical brothers sharing one ID"
+        },
+        {
+                "id": "cs8",
+                "region": "ar",
+                "year": "2011",
+                "castAr": [
+                        "أحمد حلمي (مجدي)",
+                        "دنيا سمير غانم (دينا)",
+                        "إبراهيم نصر (عزمي خاله)",
+                        "إيمي سمير غانم"
+                ],
+                "castEn": [
+                        "Ahmed Helmy (Magdy)",
+                        "Donia Samir Ghanem (Dina)",
+                        "Ibrahim Nasr",
+                        "Amy Samir Ghanem"
+                ],
+                "answerAr": "إكس لارج",
+                "answerEn": "X-Large",
+                "hintAr": "حب الأكل ومحاولات التخسيس",
+                "hintEn": "Weight-loss comedy & romance"
+        },
+        {
+                "id": "cs9",
+                "region": "ar",
+                "year": "2002",
+                "castAr": [
+                        "محمد سعد (اللمبي)",
+                        "عبلة كامل (فرنسا)",
+                        "حلا شيحة (نوسة)",
+                        "حسن حسني (العم بخ)"
+                ],
+                "castEn": [
+                        "Mohamed Saad (El Lembi)",
+                        "Abla Kamel (Faransa)",
+                        "Hala Shiha (Noussa)",
+                        "Hassan Hosny"
+                ],
+                "answerAr": "اللمبي",
+                "answerEn": "El Lembi",
+                "hintAr": "أيقونة الكوميديا في الألفية الجديدة",
+                "hintEn": "Iconic early-2000s Egyptian comedy"
+        },
+        {
+                "id": "cs10",
+                "region": "ar",
+                "year": "2005",
+                "castAr": [
+                        "محمد سعد (بوحة الصباح)",
+                        "مي عز الدين (كتة)",
+                        "حسن حسني (المعلم فرج)",
+                        "لبلبة (حلويات)"
+                ],
+                "castEn": [
+                        "Mohamed Saad (Boha)",
+                        "Mai Ezz El-Din",
+                        "Hassan Hosny",
+                        "Leblba"
+                ],
+                "answerAr": "بوحة",
+                "answerEn": "Boha",
+                "hintAr": "ورث في المدبح وجزارين",
+                "hintEn": "Butcher market comedy"
+        },
+        {
+                "id": "cs11",
+                "region": "ar",
+                "year": "2004",
+                "castAr": [
+                        "هاني رمزي (سلطان)",
+                        "نيللي كريم (سامية)",
+                        "حسن حسني (ضبش)",
+                        "طلعت زكريا (نوسة)"
+                ],
+                "castEn": [
+                        "Hany Ramzy (Sultan)",
+                        "Nelly Karim (Samia)",
+                        "Hassan Hosny (Dabash)",
+                        "Talaat Zakaria"
+                ],
+                "answerAr": "غبي منه فيه",
+                "answerEn": "Ghabi Menno Feeh",
+                "hintAr": "تخطيط لسرقة فاشلة كل مرة",
+                "hintEn": "Clueless heist trio comedy"
+        },
+        {
+                "id": "cs12",
+                "region": "ar",
+                "year": "2007",
+                "castAr": [
+                        "عادل إمام (مرجان)",
+                        "ميرفت أمين (جيهان)",
+                        "بسمة (عليا)",
+                        "أحمد مكي (إتش دبور)",
+                        "شريف سلامة"
+                ],
+                "castEn": [
+                        "Adel Emam (Morgan)",
+                        "Mervat Amin",
+                        "Basma",
+                        "Ahmed Mekki (H. Dabour)"
+                ],
+                "answerAr": "مرجان أحمد مرجان",
+                "answerEn": "Morgan Ahmed Morgan",
+                "hintAr": "رجل أعمال يدخل الجامعة",
+                "hintEn": "Tycoon goes back to university"
+        },
+        {
+                "id": "cs13",
+                "region": "ar",
+                "year": "2014",
+                "castAr": [
+                        "أحمد فهمي (خميس)",
+                        "شيكو (توت عنخ آمون)",
+                        "هشام ماجد (علاء الدين)",
+                        "بيومي فؤاد"
+                ],
+                "castEn": [
+                        "Ahmed Fahmy (Khamis)",
+                        "Chico (Tutankhamun)",
+                        "Hesham Maged (Aladdin)",
+                        "Bayoumi Fouad"
+                ],
+                "answerAr": "الحرب العالمية الثالثة",
+                "answerEn": "World War III (Egypt)",
+                "hintAr": "تماثيل متحف بتصحى بالليل",
+                "hintEn": "Museum statues wake up at night"
+        },
+        {
+                "id": "cs14",
+                "region": "ar",
+                "year": "2010",
+                "castAr": [
+                        "أحمد فهمي (سمير)",
+                        "شيكو (شهير)",
+                        "هشام ماجد (بهير)",
+                        "إيمي سمير غانم",
+                        "شريف رمزي"
+                ],
+                "castEn": [
+                        "Ahmed Fahmy (Samir)",
+                        "Chico (Shahir)",
+                        "Hesham Maged (Bahir)",
+                        "Amy Samir Ghanem"
+                ],
+                "answerAr": "سمير وشهير وبهير",
+                "answerEn": "Samir w Shahir w Bahir",
+                "hintAr": "تلات إخوات يرجعوا بالزمن للسبعينات",
+                "hintEn": "Brothers travel back to the 1970s"
+        },
+        {
+                "id": "cs15",
+                "region": "ar",
+                "year": "2015",
+                "castAr": [
+                        "أحمد عز (رضا)",
+                        "عمرو يوسف (ربيع)",
+                        "أحمد الفيشاوي (عاطف)",
+                        "كريم قاسم (رمضان)"
+                ],
+                "castEn": [
+                        "Ahmed Ezz (Reda)",
+                        "Amr Youssef (Rabie)",
+                        "Ahmed El-Fishawy (Atef)",
+                        "Karim Kassem"
+                ],
+                "answerAr": "ولاد رزق",
+                "answerEn": "Welad Rizk",
+                "hintAr": "أربع إخوات في عين شمس وعمليات خطيرة",
+                "hintEn": "Four brothers heist action film"
+        },
+        {
+                "id": "cs16",
+                "region": "ar",
+                "year": "2014",
+                "castAr": [
+                        "كريم عبدالعزيز (د. يحيى راشد)",
+                        "خالد الصاوي (شريف الكردي)",
+                        "نيللي كريم (لبنى)",
+                        "لبلبة"
+                ],
+                "castEn": [
+                        "Karim Abdel Aziz (Dr. Yehia)",
+                        "Khaled El-Sawy (Sherif)",
+                        "Nelly Karim (Lobna)",
+                        "Leblba"
+                ],
+                "answerAr": "الفيل الأزرق",
+                "answerEn": "The Blue Elephant",
+                "hintAr": "دكتور نفسي وجريمة غامضة",
+                "hintEn": "Psychological thriller masterpiece"
+        },
+        {
+                "id": "cs17",
+                "region": "en",
+                "year": "1997",
+                "castAr": [
+                        "ليوناردو دي كابريو (جاك)",
+                        "كيت وينسلت (روز)",
+                        "بيلي زين"
+                ],
+                "castEn": [
+                        "Leonardo DiCaprio (Jack)",
+                        "Kate Winslet (Rose)",
+                        "Billy Zane"
+                ],
+                "answerAr": "تايتانيك (Titanic)",
+                "answerEn": "Titanic",
+                "hintAr": "قصة حب على سفينة عملاقة",
+                "hintEn": "Famous ocean liner romance"
+        },
+        {
+                "id": "cs18",
+                "region": "en",
+                "year": "2008",
+                "castAr": [
+                        "كريستيان بيل (باتمان)",
+                        "هيث ليدجر (الجوكر)",
+                        "مورجان فريمان",
+                        "آرون إيكهارت"
+                ],
+                "castEn": [
+                        "Christian Bale (Batman)",
+                        "Heath Ledger (Joker)",
+                        "Morgan Freeman",
+                        "Aaron Eckhart"
+                ],
+                "answerAr": "فارس الظلام (The Dark Knight)",
+                "answerEn": "The Dark Knight",
+                "hintAr": "جوثام ومواجهة الجوكر",
+                "hintEn": "Gotham City superhero classic"
+        },
+        {
+                "id": "cs19",
+                "region": "en",
+                "year": "2010",
+                "castAr": [
+                        "ليوناردو دي كابريو (كوب)",
+                        "توم هاردي",
+                        "كيليان مورفي",
+                        "جوزيف جوردون ليفيت"
+                ],
+                "castEn": [
+                        "Leonardo DiCaprio (Cobb)",
+                        "Tom Hardy",
+                        "Cillian Murphy",
+                        "Joseph Gordon-Levitt"
+                ],
+                "answerAr": "إنسبشن (Inception)",
+                "answerEn": "Inception",
+                "hintAr": "سرقة الأسرار من جوه الأحلام",
+                "hintEn": "Dreams inside dreams heist"
+        },
+        {
+                "id": "cs20",
+                "region": "en",
+                "year": "1999",
+                "castAr": [
+                        "كيانو ريفز (نيو)",
+                        "لورنس فيشبورن (مورفيوس)",
+                        "كاري آن موس (ترينيتي)"
+                ],
+                "castEn": [
+                        "Keanu Reeves (Neo)",
+                        "Laurence Fishburne (Morpheus)",
+                        "Carrie-Anne Moss (Trinity)"
+                ],
+                "answerAr": "ذا ماتريكس (The Matrix)",
+                "answerEn": "The Matrix",
+                "hintAr": "حباية حمرا وحباية زرقا",
+                "hintEn": "Red pill or blue pill sci-fi"
+        },
+        {
+                "id": "cs21",
+                "region": "en",
+                "year": "2019",
+                "castAr": [
+                        "روبرت داوني جونيور (آيرون مان)",
+                        "كريس إيفانز (كابتن أمريكا)",
+                        "سكارليت جوهانسون",
+                        "جوش برولين (ثانوس)"
+                ],
+                "castEn": [
+                        "Robert Downey Jr. (Iron Man)",
+                        "Chris Evans (Capt. America)",
+                        "Scarlett Johansson",
+                        "Josh Brolin (Thanos)"
+                ],
+                "answerAr": "أفنجرز: إند جيم (Endgame)",
+                "answerEn": "Avengers: Endgame",
+                "hintAr": "آخر مواجهة مع ثانوس",
+                "hintEn": "Final battle against Thanos"
+        },
+        {
+                "id": "cs22",
+                "region": "en",
+                "year": "2001",
+                "castAr": [
+                        "دانيال رادكليف",
+                        "إيما واتسون",
+                        "روبرت جرينت",
+                        "آلان ريكمان (سنيب)"
+                ],
+                "castEn": [
+                        "Daniel Radcliffe",
+                        "Emma Watson",
+                        "Rupert Grint",
+                        "Alan Rickman (Snape)"
+                ],
+                "answerAr": "هاري بوتر (Harry Potter)",
+                "answerEn": "Harry Potter",
+                "hintAr": "مدرسة السحر هوجوورتس",
+                "hintEn": "School of witchcraft & wizardry"
+        },
+        {
+                "id": "cs23",
+                "region": "en",
+                "year": "1994",
+                "castAr": [
+                        "توم هانكس (فورست)",
+                        "روبين رايت (جيني)",
+                        "جاري سينيز (الملازم دان)"
+                ],
+                "castEn": [
+                        "Tom Hanks (Forrest)",
+                        "Robin Wright (Jenny)",
+                        "Gary Sinise (Lt. Dan)"
+                ],
+                "answerAr": "فورست جامب (Forrest Gump)",
+                "answerEn": "Forrest Gump",
+                "hintAr": "علبة شوكولاتة وجري عبر أمريكا",
+                "hintEn": "Bench, chocolates & running"
+        },
+        {
+                "id": "cs24",
+                "region": "en",
+                "year": "1990",
+                "castAr": [
+                        "ماكولي كولكين (كيفن)",
+                        "جو بيشي (هاري)",
+                        "دانيال ستيرن (مارف)"
+                ],
+                "castEn": [
+                        "Macaulay Culkin (Kevin)",
+                        "Joe Pesci (Harry)",
+                        "Daniel Stern (Marv)"
+                ],
+                "answerAr": "وحدي في المنزل (Home Alone)",
+                "answerEn": "Home Alone",
+                "hintAr": "طفل بيحط فخاخ لحرامية في الكريسماس",
+                "hintEn": "Christmas house traps comedy"
+        },
+        {
+                "id": "cs25",
+                "region": "en",
+                "year": "2014",
+                "castAr": [
+                        "ماثيو ماكونهي (كوبر)",
+                        "آن هاثاواي",
+                        "جيسيكا شاستين",
+                        "مات ديمون"
+                ],
+                "castEn": [
+                        "Matthew McConaughey (Cooper)",
+                        "Anne Hathaway",
+                        "Jessica Chastain",
+                        "Matt Damon"
+                ],
+                "answerAr": "إنترستيلار (Interstellar)",
+                "answerEn": "Interstellar",
+                "hintAr": "سفر عبر ثقب دودي لإنقاذ البشرية",
+                "hintEn": "Space wormhole epic"
+        },
+        {
+                "id": "cs26",
+                "region": "en",
+                "year": "1972",
+                "castAr": [
+                        "مارلون براندو (فيتو كورليوني)",
+                        "آل باتشينو (مايكل)",
+                        "جيمس كان",
+                        "روبرت دوفال"
+                ],
+                "castEn": [
+                        "Marlon Brando (Vito)",
+                        "Al Pacino (Michael)",
+                        "James Caan",
+                        "Robert Duvall"
+                ],
+                "answerAr": "العراب (The Godfather)",
+                "answerEn": "The Godfather",
+                "hintAr": "كلاسيكيات المافيا الإيطالية",
+                "hintEn": "Iconic mafia family saga"
+        },
+        {
+                "id": "cs27",
+                "region": "en",
+                "year": "2003",
+                "castAr": [
+                        "جوني ديب (جاك سبارو)",
+                        "أورلاندو بلوم",
+                        "كيرا نايتلي",
+                        "جيفري راش"
+                ],
+                "castEn": [
+                        "Johnny Depp (Jack Sparrow)",
+                        "Orlando Bloom",
+                        "Keira Knightley",
+                        "Geoffrey Rush"
+                ],
+                "answerAr": "قراصنة الكاريبي",
+                "answerEn": "Pirates of the Caribbean",
+                "hintAr": "سفينة اللؤلؤة السوداء",
+                "hintEn": "The Black Pearl adventure"
+        },
+        {
+                "id": "cs28",
+                "region": "en",
+                "year": "2019",
+                "castAr": [
+                        "خواكين فينيكس (آرثر فليك)",
+                        "روبرت دي نيرو",
+                        "زازي بيتز"
+                ],
+                "castEn": [
+                        "Joaquin Phoenix (Arthur Fleck)",
+                        "Robert De Niro",
+                        "Zazie Beetz"
+                ],
+                "answerAr": "جوكر (Joker)",
+                "answerEn": "Joker",
+                "hintAr": "سلّم الرقصة الشهيرة ومدينة جوثام",
+                "hintEn": "Origin drama & iconic stairs"
+        },
+        {
+                "id": "cs29",
+                "region": "en",
+                "year": "2023",
+                "castAr": [
+                        "كيليان مورفي",
+                        "إميلي بلانت",
+                        "روبرت داوني جونيور",
+                        "مات ديمون"
+                ],
+                "castEn": [
+                        "Cillian Murphy",
+                        "Emily Blunt",
+                        "Robert Downey Jr.",
+                        "Matt Damon"
+                ],
+                "answerAr": "أوبنهايمر (Oppenheimer)",
+                "answerEn": "Oppenheimer",
+                "hintAr": "عالم فيزياء وأوسكار 2024",
+                "hintEn": "Atomic bomb biopic thriller"
+        },
+        {
+                "id": "cs30",
+                "region": "en",
+                "year": "1995",
+                "castAr": [
+                        "توم هانكس (وودي)",
+                        "تيم ألين (باز يطير)",
+                        "دون ريكيلز (مستر بوتيتو)"
+                ],
+                "castEn": [
+                        "Tom Hanks (Woody)",
+                        "Tim Allen (Buzz Lightyear)",
+                        "Don Rickles (Mr. Potato Head)"
+                ],
+                "answerAr": "حكاية لعبة (Toy Story)",
+                "answerEn": "Toy Story",
+                "hintAr": "ألعاب بتتحرك أول ما الأطفال تخرج",
+                "hintEn": "Pixar toys come to life"
+        }
+]
     };
 
     const IMPROV_STYLES = [
@@ -1357,7 +2323,7 @@
         tabooDuration: 45,
         defaultMovieRegion: "all",
         players: deepClone(DEFAULT_PLAYERS),
-        customDecks: { cup: [], movies: [], quotes: [], likely: [], fiveSec: [], taboo: [], improv: [], wyr: [], emoji: [] },
+        customDecks: { cup: [], movies: [], quotes: [], likely: [], fiveSec: [], taboo: [], improv: [], wyr: [], emoji: [], eyes: [], cast: [] },
         hiddenBuiltins: []
       };
     }
@@ -1450,6 +2416,19 @@
       emojiShowHint: false,
       emojiShowAnswer: false,
       usedEmojiIds: new Set(),
+      // Player Eyes game
+      eyesRegion: "all",
+      currentEye: null,
+      eyeChoices: [],
+      eyePickedId: null,
+      eyeShowHint: false,
+      eyeShowAnswer: false,
+      usedEyeIds: new Set(),
+      // What's the Movie (Cast) game
+      currentCast: null,
+      castShowHint: false,
+      castShowAnswer: false,
+      usedCastIds: new Set(),
       // Multiplayer / Hotspot WebRTC state
       mpRole: "host",
       mpStatus: "idle", // idle | gathering | waiting | connected
@@ -1751,6 +2730,28 @@
       return ui.movieRegion === "all" ? all : all.filter(q => q.region === ui.movieRegion);
     }
 
+    function getCastPool() {
+      const all = getDeck("cast");
+      return ui.movieRegion === "all" ? all : all.filter(c => c.region === ui.movieRegion);
+    }
+
+    function getEyePool() {
+      const all = getDeck("eyes");
+      return ui.eyesRegion === "all" ? all : all.filter(e => e.region === ui.eyesRegion);
+    }
+
+    function setupEyeRound(target) {
+      ui.currentEye = target;
+      ui.eyePickedId = null;
+      ui.eyeShowHint = false;
+      ui.eyeShowAnswer = false;
+      if (!target) { ui.eyeChoices = []; return; }
+      const sameReg = getDeck("eyes").filter(x => x.id !== target.id && x.region === target.region);
+      const others = sameReg.length >= 3 ? sameReg : getDeck("eyes").filter(x => x.id !== target.id);
+      const distractors = [...others].sort(() => Math.random() - 0.5).slice(0, 3);
+      ui.eyeChoices = [target, ...distractors].sort(() => Math.random() - 0.5);
+    }
+
     function ensureActiveItems() {
       if (!ui.currentCupCard) ui.currentCupCard = pickRandomUnused(getCupPool(), ui.usedCupIds, false);
       if (!ui.currentMovie) ui.currentMovie = pickRandomUnused(getMoviePool(), ui.usedMovieIds, false);
@@ -1764,6 +2765,8 @@
       }
       if (!ui.currentWyr) ui.currentWyr = pickRandomUnused(getDeck("wyr"), ui.usedWyrIds, false);
       if (!ui.currentEmoji) ui.currentEmoji = pickRandomUnused(getDeck("emoji"), ui.usedEmojiIds, false);
+      if (!ui.currentEye) setupEyeRound(pickRandomUnused(getEyePool(), ui.usedEyeIds, false));
+      if (!ui.currentCast) ui.currentCast = pickRandomUnused(getCastPool(), ui.usedCastIds, false);
       if (state.players.length > 0) {
         if (!state.players.some(p => p.id === ui.movieActorId)) ui.movieActorId = state.players[0].id;
         if (!state.players.some(p => p.id === ui.fiveActorId)) ui.fiveActorId = state.players[0].id;
@@ -1828,7 +2831,9 @@
         getDeck("taboo").length +
         getDeck("improv").length +
         getDeck("wyr").length +
-        getDeck("emoji").length;
+        getDeck("emoji").length +
+        getDeck("eyes").length +
+        getDeck("cast").length;
 
       const sortedPlayers = [...state.players].sort((a, b) => b.score - a.score);
 
@@ -1862,7 +2867,7 @@
                 <span class="opacity-40">•</span>
                 <span class="flex items-center gap-1.5"><strong class="text-sm font-black tabular-nums" style="color: var(--hmz-teal);">${state.players.length}</strong> ${escapeHtml(t("statPlayers"))}</span>
                 <span class="opacity-40">•</span>
-                <span class="flex items-center gap-1.5"><strong class="text-sm font-black tabular-nums" style="color: var(--hmz-accent-2);">8</strong> ${escapeHtml(t("statGames"))}</span>
+                <span class="flex items-center gap-1.5"><strong class="text-sm font-black tabular-nums" style="color: var(--hmz-accent-2);">10</strong> ${escapeHtml(t("statGames"))}</span>
               </div>
             </div>
           </section>
@@ -1900,7 +2905,9 @@
               ${renderHomeTile({ icon: "🚫", badge: getDeck("taboo").length, title: t("homeCards.tabooTitle"), desc: t("homeCards.tabooDesc"), tint: "var(--hmz-accent-2-soft)", action: "navigate('party', { partyTab: 'taboo' })" })}
               ${renderHomeTile({ icon: "🎭", badge: getDeck("improv").length, title: t("homeCards.improvTitle"), desc: t("homeCards.improvDesc"), tint: "var(--hmz-accent-soft)", action: "navigate('party', { partyTab: 'improv' })" })}
               ${renderHomeTile({ icon: "⚖️", badge: getDeck("wyr").length, title: t("homeCards.wyrTitle"), desc: t("homeCards.wyrDesc"), tint: "var(--hmz-sky-soft)", action: "navigate('party', { partyTab: 'wyr' })" })}
-              ${renderHomeTile({ icon: "🧩", badge: getDeck("emoji").length, title: t("homeCards.emojiTitle"), desc: t("homeCards.emojiDesc"), tint: "var(--hmz-teal-soft)", action: "navigate('party', { partyTab: 'emoji' })" })}
+              ${renderHomeTile({ icon: "👀", badge: getDeck("eyes").length, title: t("homeCards.eyesTitle"), desc: t("homeCards.eyesDesc"), tint: "var(--hmz-accent-soft)", action: "navigate('party', { partyTab: 'eyes' })" })}
+              ${renderHomeTile({ icon: "🎞️", badge: getDeck("cast").length, title: t("homeCards.castTitle"), desc: t("homeCards.castDesc"), tint: "var(--hmz-teal-soft)", action: "navigate('movies', { movieTab: 'cast' })" })}
+              ${renderHomeTile({ icon: "🧩", badge: getDeck("emoji").length, title: t("homeCards.emojiTitle"), desc: t("homeCards.emojiDesc"), tint: "var(--hmz-sky-soft)", action: "navigate('party', { partyTab: 'emoji' })" })}
             </div>
           </section>
         </div>
@@ -2281,9 +3288,10 @@
               <h1 class="text-xl sm:text-2xl font-black flex items-center gap-2"><span>🎬</span>${escapeHtml(t("movies.title"))}</h1>
               <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">${escapeHtml(t("movies.subtitle"))}</p>
             </div>
-            <div class="inline-flex p-1 rounded-2xl border border-[var(--card-border)] self-start" style="background-color: var(--content);">
+            <div class="flex items-center gap-1 p-1 rounded-2xl border border-[var(--card-border)] hmz-scroll-x self-start max-w-full" style="background-color: var(--content);">
               <button onclick="setMovieTab('act')" class="px-4 py-1.5 rounded-xl text-xs font-extrabold transition" style="${ui.movieTab === "act" ? "background: linear-gradient(135deg, var(--hmz-accent), var(--hmz-accent-strong)); color: var(--hmz-ink-on-accent);" : "color: var(--muted-foreground);"}">🎭 ${escapeHtml(t("movies.tabAct"))}</button>
-              <button onclick="setMovieTab('quote')" class="px-4 py-1.5 rounded-xl text-xs font-extrabold transition" style="${ui.movieTab === "quote" ? "background: linear-gradient(135deg, var(--hmz-accent), var(--hmz-accent-strong)); color: var(--hmz-ink-on-accent);" : "color: var(--muted-foreground);"}">💬 ${escapeHtml(t("movies.tabQuote"))}</button>
+              <button onclick="setMovieTab('quote')" class="px-3.5 py-1.5 rounded-xl text-xs font-extrabold transition whitespace-nowrap" style="${ui.movieTab === "quote" ? "background: linear-gradient(135deg, var(--hmz-accent), var(--hmz-accent-strong)); color: var(--hmz-ink-on-accent);" : "color: var(--muted-foreground);"}">💬 ${escapeHtml(t("movies.tabQuote"))}</button>
+              <button onclick="setMovieTab('cast')" class="px-3.5 py-1.5 rounded-xl text-xs font-extrabold transition whitespace-nowrap" style="${ui.movieTab === "cast" ? "background: linear-gradient(135deg, var(--hmz-accent), var(--hmz-accent-strong)); color: var(--hmz-ink-on-accent);" : "color: var(--muted-foreground);"}">🎞️ ${escapeHtml(t("movies.tabCast"))}</button>
             </div>
           </div>
 
@@ -2297,7 +3305,7 @@
             `).join("")}
           </div>
 
-          ${ui.movieTab === "act" ? `
+          ${ui.movieTab === "cast" ? renderCastGame() : ui.movieTab === "act" ? `
             <div class="grid grid-cols-1 lg:grid-cols-5 gap-5 items-start">
               <!-- Secret Movie Card -->
               <div class="lg:col-span-3 hmz-card p-5 sm:p-6 space-y-4">
@@ -2432,6 +3440,9 @@
       ui.currentQuote = pickRandomUnused(getQuotePool(), ui.usedQuoteIds, false);
       ui.quoteShowHint = false;
       ui.quoteShowAnswer = false;
+      ui.currentCast = pickRandomUnused(getCastPool(), ui.usedCastIds, false);
+      ui.castShowHint = false;
+      ui.castShowAnswer = false;
       render();
     }
     function pickRandomMovieActor() {
@@ -2517,6 +3528,80 @@
       nextQuoteCard();
     }
 
+    function renderCastGame() {
+      const card = ui.currentCast;
+      if (!card) return "";
+      const castList = state.lang === "ar" ? (card.castAr || card.castEn || []) : (card.castEn || card.castAr || []);
+      const pool = getCastPool();
+      const used = pool.filter(c => ui.usedCastIds.has(c.id)).length;
+      return `
+        <div class="max-w-2xl mx-auto hmz-card p-5 sm:p-8 space-y-5 text-center">
+          <div class="flex items-center justify-between gap-2 text-xs font-bold">
+            <span class="px-3 py-1 rounded-full" style="background-color: var(--hmz-teal-soft); color: var(--hmz-teal);">
+              🎞️ ${card.region === "ar" ? (state.lang === "ar" ? "سينما مصرية وعربية" : "Egyptian / Arabic") : (state.lang === "ar" ? "سينما عالمية" : "Global Cinema")}
+            </span>
+            <span class="text-[var(--muted-foreground)] tabular-nums">${used}/${pool.length}</span>
+          </div>
+
+          <div class="p-5 sm:p-6 rounded-2xl border border-[var(--border)] space-y-4" style="background-color: var(--content);">
+            <div class="text-sm font-extrabold text-[var(--muted-foreground)]">${escapeHtml(t("movies.castPrompt"))}</div>
+            <div class="flex flex-wrap justify-center gap-2.5">
+              ${castList.map((member, i) => `
+                <div class="px-4 py-2.5 rounded-2xl border font-extrabold text-sm sm:text-base flex items-center gap-2 shadow-sm" style="background-color: var(--card); border-color: var(--border);">
+                  <span class="text-base" aria-hidden="true">${["🎭","🎬","⭐","🌟","🎤"][i % 5]}</span>
+                  <span>${escapeHtml(member)}</span>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+
+          ${ui.castShowHint ? `
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold hmz-pop" style="background-color: var(--hmz-sky-soft); color: var(--hmz-sky);">
+              <span>💡</span><span>${card.year ? escapeHtml(card.year) + " · " : ""}${escapeHtml(localize(card, "hintAr", "hintEn"))}</span>
+            </div>
+          ` : ""}
+
+          ${ui.castShowAnswer ? `
+            <div class="p-4 rounded-2xl border-2 hmz-pop space-y-1" style="background-color: var(--hmz-accent-soft); border-color: var(--hmz-accent);">
+              <div class="text-xs font-bold" style="color: var(--hmz-accent);">🎬 ${state.lang === "ar" ? "الفيلم هو:" : "The movie is:"}</div>
+              <div class="text-xl sm:text-2xl font-black">${escapeHtml(localize(card, "answerAr", "answerEn"))}</div>
+            </div>
+          ` : ""}
+
+          <div class="flex flex-wrap items-center justify-center gap-2.5">
+            <button onclick="ui.castShowHint=!ui.castShowHint; sfx.click(); render(); broadcastState();" class="hmz-btn-ghost px-4 py-2.5 rounded-2xl text-xs font-bold">💡 ${escapeHtml(t("movies.hintBtn"))}</button>
+            <button onclick="ui.castShowAnswer=!ui.castShowAnswer; sfx.flip(); render(); broadcastState();" class="hmz-btn-primary px-6 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold">
+              ${escapeHtml(ui.castShowAnswer ? t("movies.hideAnswer") : t("movies.revealAnswer"))}
+            </button>
+            <button onclick="nextCastCard()" class="hmz-btn-ghost px-4 py-2.5 rounded-2xl text-xs font-bold">⏭️ ${escapeHtml(t("movies.castNext"))}</button>
+          </div>
+
+          ${ui.castShowAnswer ? `
+            <div class="pt-3 border-t border-[var(--card-border)] space-y-2.5">
+              <div class="text-xs font-bold text-[var(--muted-foreground)]">${escapeHtml(t("movies.castAward"))}</div>
+              <div class="flex flex-wrap justify-center gap-2">
+                ${state.players.map(p => `
+                  <button onclick="addScore('${p.id}', 15); nextCastCard();" class="hmz-btn-ghost px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5">
+                    <span>${p.avatar}</span><span>${escapeHtml(p.name)}</span>
+                    <span class="font-black" style="color: var(--hmz-teal);">+15</span>
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+          ` : ""}
+        </div>
+      `;
+    }
+
+    function nextCastCard() {
+      sfx.flip();
+      ui.currentCast = pickRandomUnused(getCastPool(), ui.usedCastIds, true);
+      ui.castShowHint = false;
+      ui.castShowAnswer = false;
+      render();
+      broadcastState();
+    }
+
     // ========================
     // RENDER: PARTY GAMES (MOST LIKELY, 5-SEC, TABOO)
     // ========================
@@ -2529,7 +3614,8 @@
         { id: "taboo", icon: "🚫", label: t("party.tabTaboo") },
         { id: "improv", icon: "🎭", label: t("party.tabImprov") },
         { id: "wyr", icon: "⚖️", label: t("party.tabWyr") },
-        { id: "emoji", icon: "🧩", label: t("party.tabEmoji") }
+        { id: "emoji", icon: "🧩", label: t("party.tabEmoji") },
+        { id: "eyes", icon: "👀", label: t("party.tabEyes") }
       ];
       const activeView =
         ui.partyTab === "likely" ? renderLikelyGame() :
@@ -2537,7 +3623,8 @@
         ui.partyTab === "taboo" ? renderTabooGame(tabooActor) :
         ui.partyTab === "improv" ? renderImprovGame() :
         ui.partyTab === "wyr" ? renderWyrGame() :
-        renderEmojiGame();
+        ui.partyTab === "emoji" ? renderEmojiGame() :
+        renderEyesGame();
 
       return `
         <div class="hmz-view-enter space-y-5">
@@ -2772,6 +3859,134 @@
       ui.currentEmoji = pickRandomUnused(getDeck("emoji"), ui.usedEmojiIds, true);
       ui.emojiShowHint = false;
       ui.emojiShowAnswer = false;
+      render();
+      broadcastState();
+    }
+
+    function renderEyesGame() {
+      const card = ui.currentEye;
+      if (!card) return "";
+      const pool = getEyePool();
+      const used = pool.filter(e => ui.usedEyeIds.has(e.id)).length;
+      const regOpts = ["all", "ar", "en"];
+      const pickedCorrect = ui.eyePickedId && ui.eyePickedId === card.id;
+      const pickedWrong = ui.eyePickedId && ui.eyePickedId !== card.id;
+      return `
+        <div class="max-w-2xl mx-auto hmz-card p-4 sm:p-7 space-y-4 text-center">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-1.5 hmz-scroll-x">
+              ${regOpts.map(r => `
+                <button onclick="setEyesRegion('${r}')" class="shrink-0 px-3 py-1 rounded-full text-xs font-bold border transition" style="${ui.eyesRegion === r ? "background-color: var(--hmz-accent-soft); border-color: var(--hmz-accent); color: var(--hmz-accent);" : "background-color: var(--content); border-color: var(--border); color: var(--muted-foreground);"}">
+                  ${escapeHtml(t("party.eyesRegions." + r))}
+                </button>
+              `).join("")}
+            </div>
+            <span class="text-xs font-bold text-[var(--muted-foreground)] tabular-nums">${used}/${pool.length}</span>
+          </div>
+
+          <div class="text-base sm:text-lg font-black">👀 ${escapeHtml(t("party.eyesPrompt"))}</div>
+
+          <!-- Eye Strip Spotlight Frame -->
+          <div class="relative rounded-2xl overflow-hidden border-2 shadow-xl mx-auto max-w-[460px] bg-black" style="border-color: ${ui.eyeShowAnswer ? "var(--hmz-teal)" : "var(--hmz-accent)"};">
+            ${card.eyeImg ? `
+              <img src="${escapeHtml(card.eyeImg)}" alt="Player Eyes" class="w-full aspect-[3/1] object-cover select-none pointer-events-none" draggable="false" />
+            ` : `
+              <div class="py-10 text-4xl">⚽👀</div>
+            `}
+            <div class="absolute inset-0 pointer-events-none" style="box-shadow: inset 0 0 28px rgba(0,0,0,0.45);"></div>
+          </div>
+
+          ${ui.eyeShowHint ? `
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-xl text-xs font-bold hmz-pop" style="background-color: var(--hmz-sky-soft); color: var(--hmz-sky);">
+              <span>💡</span><span>${escapeHtml(localize(card, "hintAr", "hintEn"))}</span>
+            </div>
+          ` : ""}
+
+          ${pickedWrong && !ui.eyeShowAnswer ? `
+            <div class="text-xs font-extrabold hmz-shake" style="color: var(--hmz-accent-2);">❌ ${escapeHtml(t("party.eyesWrong"))}</div>
+          ` : ""}
+          ${pickedCorrect ? `
+            <div class="text-xs font-extrabold hmz-pop" style="color: var(--hmz-teal);">✅ ${escapeHtml(t("party.eyesCorrect"))}</div>
+          ` : ""}
+
+          <!-- 4 Multiple Choice Buttons -->
+          ${!ui.eyeShowAnswer && ui.eyeChoices.length ? `
+            <div class="grid grid-cols-2 gap-2.5 pt-1">
+              ${ui.eyeChoices.map(ch => {
+                const isPicked = ui.eyePickedId === ch.id;
+                const isRight = ch.id === card.id;
+                let sty = "background-color: var(--content); border-color: var(--border); color: var(--foreground);";
+                if (isPicked && isRight) sty = "background-color: var(--hmz-teal-soft); border-color: var(--hmz-teal); color: var(--hmz-teal);";
+                else if (isPicked && !isRight) sty = "background-color: var(--hmz-accent-2-soft); border-color: var(--hmz-accent-2); color: var(--hmz-accent-2);";
+                return `
+                  <button onclick="pickEyeChoice('${ch.id}')" class="py-3 px-3 rounded-2xl border-2 text-xs sm:text-sm font-extrabold transition active:scale-95" style="${sty}">
+                    ${escapeHtml(localize(ch, "nameAr", "nameEn"))}
+                  </button>
+                `;
+              }).join("")}
+            </div>
+          ` : ""}
+
+          <!-- Revealed Full Face Card -->
+          ${ui.eyeShowAnswer ? `
+            <div class="p-4 rounded-2xl border-2 hmz-pop flex flex-col sm:flex-row items-center justify-center gap-4" style="background-color: var(--hmz-teal-soft); border-color: var(--hmz-teal);">
+              ${card.faceImg ? `<img src="${escapeHtml(card.faceImg)}" alt="${escapeHtml(localize(card, "nameAr", "nameEn"))}" class="w-24 h-24 rounded-2xl object-cover border-2 shadow-lg shrink-0" style="border-color: var(--hmz-teal);" />` : ""}
+              <div class="space-y-1 text-center sm:text-start">
+                <div class="text-xs font-bold" style="color: var(--hmz-teal);">⚽ ${state.lang === "ar" ? "اللاعب هو:" : "The player is:"}</div>
+                <div class="text-xl sm:text-2xl font-black">${escapeHtml(localize(card, "nameAr", "nameEn"))}</div>
+                <div class="text-xs font-bold text-[var(--muted-foreground)]">${escapeHtml(localize(card, "hintAr", "hintEn"))}</div>
+              </div>
+            </div>
+          ` : ""}
+
+          <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+            <button onclick="ui.eyeShowHint=!ui.eyeShowHint; sfx.click(); render(); broadcastState();" class="hmz-btn-ghost px-4 py-2.5 rounded-2xl text-xs font-bold">💡 ${escapeHtml(t("movies.hintBtn"))}</button>
+            <button onclick="ui.eyeShowAnswer=!ui.eyeShowAnswer; sfx.flip(); if(ui.eyeShowAnswer) launchConfetti(35); render(); broadcastState();" class="hmz-btn-primary px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-extrabold">
+              ${escapeHtml(ui.eyeShowAnswer ? t("movies.hideAnswer") : t("party.eyesRevealBtn"))}
+            </button>
+            <button onclick="nextEyeCard()" class="hmz-btn-ghost px-4 py-2.5 rounded-2xl text-xs font-bold">⏭️ ${escapeHtml(t("party.eyesNext"))}</button>
+          </div>
+
+          ${ui.eyeShowAnswer ? `
+            <div class="pt-3 border-t border-[var(--card-border)] space-y-2.5">
+              <div class="text-xs font-bold text-[var(--muted-foreground)]">${escapeHtml(t("party.eyesAward"))}</div>
+              <div class="flex flex-wrap justify-center gap-2">
+                ${state.players.map(p => `
+                  <button onclick="addScore('${p.id}', 15); nextEyeCard();" class="hmz-btn-ghost px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5">
+                    <span>${p.avatar}</span><span>${escapeHtml(p.name)}</span>
+                    <span class="font-black" style="color: var(--hmz-teal);">+15</span>
+                  </button>
+                `).join("")}
+              </div>
+            </div>
+          ` : ""}
+        </div>
+      `;
+    }
+
+    function setEyesRegion(reg) {
+      sfx.click();
+      ui.eyesRegion = reg;
+      setupEyeRound(pickRandomUnused(getEyePool(), ui.usedEyeIds, false));
+      render();
+      broadcastState();
+    }
+    function pickEyeChoice(choiceId) {
+      if (!ui.currentEye || ui.eyeShowAnswer) return;
+      ui.eyePickedId = choiceId;
+      if (choiceId === ui.currentEye.id) {
+        ui.eyeShowAnswer = true;
+        sfx.win();
+        launchConfetti(48);
+      } else {
+        sfx.penalty();
+      }
+      render();
+      broadcastState();
+    }
+    function nextEyeCard() {
+      sfx.flip();
+      setupEyeRound(pickRandomUnused(getEyePool(), ui.usedEyeIds, true));
       render();
       broadcastState();
     }
@@ -3131,7 +4346,7 @@
     }
 
     function renderControlDecks() {
-      const types = ["cup", "movies", "quotes", "likely", "fiveSec", "taboo", "improv", "wyr", "emoji"];
+      const types = ["cup", "movies", "quotes", "cast", "eyes", "likely", "fiveSec", "taboo", "improv", "wyr", "emoji"];
       const list = getDeck(ui.controlDeckType, true);
       const q = ui.controlSearch.trim().toLowerCase();
       const filtered = q ? list.filter(item => JSON.stringify(item).toLowerCase().includes(q)) : list;
@@ -3170,6 +4385,8 @@
           type === "taboo" ? localize(item, "wordAr", "wordEn") :
           type === "wyr" ? `${localize(item, "aAr", "aEn")} / ${localize(item, "bAr", "bEn")}` :
           type === "emoji" ? `${item.emojis || ""} — ${localize(item, "answerAr", "answerEn")}` :
+          type === "eyes" ? localize(item, "nameAr", "nameEn") :
+          type === "cast" ? `${localize(item, "answerAr", "answerEn")} — ${(state.lang === "ar" ? (item.castAr || []) : (item.castEn || [])).slice(0, 2).join(" · ")}` :
           localize(item, "ar", "en");
         const secondary =
           type === "quotes" ? localize(item, "answerAr", "answerEn") :
@@ -3586,6 +4803,29 @@
           <input name="answerEn" placeholder="${escapeHtml(t("editor.movieAnswerEn"))}" value="${escapeHtml(existing?.answerEn || "")}" class="hmz-input w-full" dir="ltr" />
           <input name="hintAr" placeholder="${escapeHtml(t("editor.actorHint"))}" value="${escapeHtml(existing?.hintAr || "")}" class="hmz-input w-full" />
         `;
+      } else if (type === "cast") {
+        fields = `
+          <select name="region" class="hmz-input w-full">
+            <option value="ar" ${existing?.region === "ar" ? "selected" : ""}>${escapeHtml(t("movies.regions.ar"))}</option>
+            <option value="en" ${existing?.region === "en" ? "selected" : ""}>${escapeHtml(t("movies.regions.en"))}</option>
+          </select>
+          <textarea name="castAr" rows="2" placeholder="الشخصيات/الممثلين بالعربي (افصل بفاصلة)" class="hmz-input w-full">${escapeHtml((existing?.castAr || []).join(", "))}</textarea>
+          <textarea name="castEn" rows="2" placeholder="Cast/Characters in English (comma separated)" class="hmz-input w-full" dir="ltr">${escapeHtml((existing?.castEn || []).join(", "))}</textarea>
+          <input name="answerAr" placeholder="${escapeHtml(t("editor.movieAnswerAr"))}" value="${escapeHtml(existing?.answerAr || "")}" class="hmz-input w-full" />
+          <input name="answerEn" placeholder="${escapeHtml(t("editor.movieAnswerEn"))}" value="${escapeHtml(existing?.answerEn || "")}" class="hmz-input w-full" dir="ltr" />
+          <input name="hintAr" placeholder="${escapeHtml(t("editor.actorHint"))}" value="${escapeHtml(existing?.hintAr || "")}" class="hmz-input w-full" />
+        `;
+      } else if (type === "eyes") {
+        fields = `
+          <select name="region" class="hmz-input w-full">
+            <option value="ar" ${existing?.region === "ar" ? "selected" : ""}>${escapeHtml(t("party.eyesRegions.ar"))}</option>
+            <option value="en" ${existing?.region === "en" ? "selected" : ""}>${escapeHtml(t("party.eyesRegions.en"))}</option>
+          </select>
+          <input name="nameAr" placeholder="اسم اللاعب بالعربي" value="${escapeHtml(existing?.nameAr || "")}" class="hmz-input w-full" />
+          <input name="nameEn" placeholder="Player name in English" value="${escapeHtml(existing?.nameEn || "")}" class="hmz-input w-full" dir="ltr" />
+          <input name="eyeImg" placeholder="رابط صورة العيون (اختياري)" value="${escapeHtml(existing?.eyeImg || "")}" class="hmz-input w-full" dir="ltr" />
+          <input name="hintAr" placeholder="تلميح (البلد / المركز)" value="${escapeHtml(existing?.hintAr || "")}" class="hmz-input w-full" />
+        `;
       } else {
         fields = `
           <div>
@@ -3641,6 +4881,14 @@
         if ((!obj.aAr && !obj.aEn) || (!obj.bAr && !obj.bEn)) return showToast(t("editor.requiredErr"), "⚠️");
       } else if (type === "emoji") {
         if (!obj.emojis || (!obj.answerAr && !obj.answerEn)) return showToast(t("editor.requiredErr"), "⚠️");
+        obj.hintEn = obj.hintAr;
+      } else if (type === "cast") {
+        obj.castAr = (obj.castAr || "").split(/[,،]/).map(s => s.trim()).filter(Boolean);
+        obj.castEn = (obj.castEn || "").split(/[,،]/).map(s => s.trim()).filter(Boolean);
+        if ((!obj.castAr.length && !obj.castEn.length) || (!obj.answerAr && !obj.answerEn)) return showToast(t("editor.requiredErr"), "⚠️");
+        obj.hintEn = obj.hintAr;
+      } else if (type === "eyes") {
+        if (!obj.nameAr && !obj.nameEn) return showToast(t("editor.requiredErr"), "⚠️");
         obj.hintEn = obj.hintAr;
       } else {
         if (!obj.ar && !obj.en) return showToast(t("editor.requiredErr"), "⚠️");
@@ -3916,7 +5164,15 @@
         wyrVotesB: ui.wyrVotesB,
         currentEmoji: ui.currentEmoji,
         emojiShowHint: ui.emojiShowHint,
-        emojiShowAnswer: ui.emojiShowAnswer
+        emojiShowAnswer: ui.emojiShowAnswer,
+        currentEye: ui.currentEye,
+        eyeChoices: ui.eyeChoices,
+        eyePickedId: ui.eyePickedId,
+        eyeShowHint: ui.eyeShowHint,
+        eyeShowAnswer: ui.eyeShowAnswer,
+        currentCast: ui.currentCast,
+        castShowHint: ui.castShowHint,
+        castShowAnswer: ui.castShowAnswer
       };
     }
 
@@ -3964,7 +5220,15 @@
           wyrVotesB: p.wyrVotesB ?? 0,
           currentEmoji: p.currentEmoji ?? ui.currentEmoji,
           emojiShowHint: p.emojiShowHint ?? false,
-          emojiShowAnswer: p.emojiShowAnswer ?? false
+          emojiShowAnswer: p.emojiShowAnswer ?? false,
+          currentEye: p.currentEye ?? ui.currentEye,
+          eyeChoices: p.eyeChoices ?? ui.eyeChoices,
+          eyePickedId: p.eyePickedId ?? null,
+          eyeShowHint: p.eyeShowHint ?? false,
+          eyeShowAnswer: p.eyeShowAnswer ?? false,
+          currentCast: p.currentCast ?? ui.currentCast,
+          castShowHint: p.castShowHint ?? false,
+          castShowAnswer: p.castShowAnswer ?? false
         });
         applyShellPrefs();
         render();
